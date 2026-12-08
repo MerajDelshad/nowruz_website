@@ -92,13 +92,35 @@ const PEOPLE = {
     punishment: [
       "به همه شاورمای امیر را می‌دهد (امیدوارم امیر خودمون نباشه)"
     ]
+  },
+  parya: {
+    name: "Parya (پریا)",
+    image: "images/parya.jpg",
+    bet: [
+      "زدن پنج تا شنا (روزانه زدن یا بعد از 3 ماه رو نمیدونم ولی در هر صورت تولدشان مبارک)",
+      "توانمند شدن در زدن اسپلیت"
+    ],
+    punishment: [
+      "پیتزای اوبسو شف به تمام افراد دیگر شرط‌بندی میدهد. (در هنگام نوشتن این شرط گرسنه‌ام شد. پیتزا زیبا است)"
+    ]
+  },
+  kafi: {
+    name: "Shayan Kafi (کافی)",
+    image: "images/kafi.jpg",
+    bet: [
+      "آقای کافی باید مبلغ 250 میلیون تومان (دو میلیارد و پانصد میلیون ریال) (250 هزارتومن نیست خودش بهم گفت) تا پایان زمستان امسال به دست بیاورد."
+    ],
+    punishment: [
+      "ایشان به شوخی گفت کمک به خرید مزه و عرق و ایموجی گریه حاصل از خنده زیاد در چت با بنده نهاد.",
+      "ایشان نمیداند اگر موفق نشود 250 میلیون تومان به دست آورد. مزه‌ی زندگی خویشتن بوی سیگارِ ارزان قیمت و بازی شش رنگین کمان حمله میگیرد."
+    ]
   }
 };
 
 // Group codes. The key is the code people type (lowercase, no spaces).
 // A person can be in as many groups as you like.
 const GROUPS = {
-  darbar:  { title: "Darbar",  people: ["meraj", "ghazal", "amir", "sina", "negar", "nami", "bella", "shayan"] },
+  darbar:  { title: "Darbar",  people: ["meraj", "ghazal", "amir", "sina", "negar", "nami", "bella", "shayan", "parya", "kafi"] },
   example: { title: "Example", people: ["meraj"] }
 };
 
